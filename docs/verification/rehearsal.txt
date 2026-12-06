@@ -1,0 +1,1 @@
+PASS 400 mixed firmware commands incl all 256 command bytes

@@ -1,0 +1,43 @@
+{
+  "benches": [
+    "tb_narrow_mmio",
+    "tb_arty_reset",
+    "tb_tt",
+    "tb_bus",
+    "tb_modes",
+    "tb_edges",
+    "tb_uart",
+    "tb_alu",
+    "tb_alu_adjacent",
+    "tb_pipeline",
+    "mac_tb",
+    "tb_matrix",
+    "tb_cpu",
+    "tb_board",
+    "tb_cpu_mixed",
+    "tb_cpu_instructions"
+  ],
+  "traces": {
+    "tb_matrix/matrix.txt": {
+      "rows": 524288,
+      "sha256_lf": "2b1e6ba47914b80b9e32b17f77ddb95627a0a9d68ea4596d8881273648265d6e"
+    },
+    "tb_board/serial.txt": {
+      "rows": 26,
+      "sha256_lf": "828c019ad13b6f4bea67505a4d1c51f384a7d29f8bddd50eee8e33f037122d53"
+    },
+    "tb_cpu/serial.txt": {
+      "rows": 26,
+      "sha256_lf": "828c019ad13b6f4bea67505a4d1c51f384a7d29f8bddd50eee8e33f037122d53"
+    },
+    "tb_bus/stream.txt": {
+      "rows": 34,
+      "sha256_lf": "fdb1ddfa2b00e407ac269e8bf3250702edb42fffc3280f35a6f96b0ca555e3f3"
+    },
+    "tb_cpu_mixed/serial.txt": {
+      "rows": 324,
+      "sha256_lf": "b513eda3e969f329c3fae509040fdd5ccfc2f27c3ee2b0b5e000dd3100836a46"
+    }
+  },
+  "status": "PASS"
+}

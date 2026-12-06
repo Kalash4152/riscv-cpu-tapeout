@@ -1,0 +1,3 @@
+PASS official nominal SDF equals locally simulated SDF after normalizing the DATE field.
+Official SHA256 6c78be8c87af85f9a8c08f1d420ecaac47bc8275bf2b4a0855a60d88dce908bb
+Local SHA256 9fe8337546fb6ec7de3d969561ab2403c9a22c921d61d9e8dfb8f90af8a6b244

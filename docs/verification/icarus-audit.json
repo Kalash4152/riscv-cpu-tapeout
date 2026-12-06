@@ -1,0 +1,17 @@
+{
+  "engine": "icarus",
+  "matrix_records": 524288,
+  "mmio_stream_transfers": 34,
+  "uart_frames_per_bench": 26,
+  "mutation_rejections": [
+    "result",
+    "flag",
+    "mode",
+    "latency",
+    "missing completion"
+  ],
+  "mixed_host_commands": 320,
+  "distinct_command_bytes": 256,
+  "matrix_sha256": "3465e3065f8931304bdd11d0f26ca695764d4ec7b5f8f7025b7384ee926c8d40",
+  "status": "PASS"
+}

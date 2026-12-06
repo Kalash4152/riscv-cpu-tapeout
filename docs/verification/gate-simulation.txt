@@ -1,0 +1,3 @@
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "design.sdf", for root module "/tb_tt/dut".
+PASS TT wrapper boot, enable, disable, UART idle and high impedance GPIO enables
+** TESTS=1 PASS=1 FAIL=0 SKIP=0            5741801.00          61.66      93122.97  **
