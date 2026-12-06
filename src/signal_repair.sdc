@@ -8,7 +8,8 @@ if {$::env(STEP_ID) in {OpenROAD.RepairDesignPostGPL OpenROAD.RepairDesignPostGR
         sky130_fd_sc_hd__dlymetal*
         sky130_fd_sc_hd__clkdlybuf*
         sky130_fd_sc_hd__buf_1
-        sky130_fd_sc_hd__clkbuf_1
+        sky130_fd_sc_hd__clkbuf_*
+        sky130_fd_sc_hd__*buf*_1
     }
     foreach pattern $signal_buffers {
         if {[llength [get_lib_cells -quiet */$pattern]]} {
