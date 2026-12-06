@@ -45,3 +45,15 @@ jobs:
       id-token: write   # to verify the deployment originates from an appropriate source
     steps:
       - uses: TinyTapeout/tt-gds-action/viewer@ttsky27a
+
+  electrical_signoff:
+    needs: gds
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: tt_submission
+          path: artifact
+      - name: Check nine extracted corners and physical metrics
+        run: python3 scripts/check_signoff.py artifact/tt_submission/stats/metrics.csv
